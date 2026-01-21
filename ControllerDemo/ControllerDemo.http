@@ -1,0 +1,6 @@
+@ControllerDemo_HostAddress = http://localhost:5150
+
+GET {{ControllerDemo_HostAddress}}/api/students/
+Accept: application/json
+
+###
