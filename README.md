@@ -33,6 +33,33 @@ This is an ASP.NET Core Web API project demonstrating basic controller usage, en
    https://localhost:<port>/swagger
    ```
 
+
+## JWT Authentication
+
+This project includes JWT (JSON Web Token) authentication for securing API endpoints.
+
+### How It Works
+- Users authenticate and receive a JWT token.
+- Protected endpoints require the JWT token in the `Authorization` header as a Bearer token.
+
+### Usage
+1. Create a JWT token for testing:
+   ```
+   dotnet user-jwts create
+   ```
+   Copy the token value from the output.
+2. Run the project:
+   ```
+   dotnet run
+   ```
+3. Use the token in API requests:
+   - In Swagger UI, click "Authorize" and paste the token as a Bearer token.
+    - In Postman, choose **Auth Type: Bearer Token** in the Authorization tab and paste your token into the field.
+
+### Configuration
+- JWT settings are configured in `appsettings.json` and/or `appsettings.Development.json`.
+- Update issuer, audience, and secret key as needed for your environment.
+
 ## Project Structure
 - `Controllers/` - API controllers
 - `Models/` - Entity models (e.g., Student)
